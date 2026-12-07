@@ -1,2 +1,2 @@
 // Generado por extraer.py — no editar a mano.
-window.ESTADO_ACT = {"intento": "2026-12-04T12:03:55", "resultado": "ok", "mensaje": "137.975 consultas válidas de 137.975 leídas; corte 2026-12-03; 710 en proceso", "archivo": "Detalle_Consulta_SIAC_20261204_041506.xlsx"};
+window.ESTADO_ACT = {"intento": "2026-12-07T08:12:46", "resultado": "error", "mensaje": "No se pudo acceder a http://reportes.mbienes.cl/etl-output/siac/detalle_consulta/detalle_consulta_siac.php tras 3 intentos: <urlopen error [Errno 11001] getaddrinfo failed>. Este enlace solo responde dentro de la red del Ministerio.", "archivo": null};
